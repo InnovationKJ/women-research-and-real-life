@@ -50,12 +50,16 @@
       letter-spacing: 0.01em;
     }
     .site-nav .brand span { color: var(--gold); }
-    .site-nav .nav-label {
-      font-size: 0.78rem;
-      color: var(--slate);
-      letter-spacing: 0.06em;
+    .back-link {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
+      color: rgba(245,240,232,0.65);
+      text-decoration: none;
+      transition: color 0.2s;
     }
+    .back-link:hover { color: var(--gold); }
 
     /* ── HERO ── */
     .hero {
@@ -291,8 +295,8 @@
 <body>
 
   <nav class="site-nav">
-    <a href="https://karenjensen.io" class="brand">Karen Jensen <span>↗</span></a>
-    <span class="nav-label">Research &amp; Real Life</span>
+    <a href="https://karenjensen.io" class="brand">Karen Jensen <span>·</span> The Find a Way Group</a>
+    <a href="https://karenjensen.io" class="back-link">← Back to site</a>
   </nav>
 
   <header class="hero">
